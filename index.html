@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Frases Diarias</title>
+
+  <!-- Enlace al manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff4e6;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #ff6f00;
+    }
+    #frase {
+      font-size: 22px;
+      margin: 30px 0;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      background: #ff9800;
+      color: white;
+      border: none;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🍦 Frases Diarias</h1>
+
+  <div id="frase">Pulsa el botón</div>
+
+  <button onclick="nuevaFrase()">Nueva frase</button>
+
+  <script>
+    const frases = [
+      "Sigue adelante, incluso lento es progreso",
+      "Tu esfuerzo vale la pena",
+      "Hoy también cuenta",
+      "No te rindas, estás aprendiendo",
+      "Confía en el proceso"
+    ];
+
+    function nuevaFrase() {
+      const random = Math.floor(Math.random() * frases.length);
+      document.getElementById("frase").innerText = frases[random];
+    }
+  </script>
+</body>
+</html>

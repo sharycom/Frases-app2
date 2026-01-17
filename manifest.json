@@ -1,0 +1,8 @@
+{
+  "name": "Frases Diarias",
+  "short_name": "Frases",
+  "start_url": "frases.html",
+  "display": "standalone",
+  "background_color": "#fff4e6",
+  "theme_color": "#ff9800"
+}
